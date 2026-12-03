@@ -86,7 +86,7 @@
       if (p.sizes) {
         var lab = el("label", null, T[lang].size); lab.htmlFor = "size-" + p.id;
         sel = el("select"); sel.id = "size-" + p.id;
-        p.sizes.forEach(function (s, i) { var o = el("option", null, s); o.value = s; if (i === p.sizes.length - 1) o.selected = true; sel.appendChild(o); });
+        p.sizes.forEach(function (s, i) { var o = el("option", null, s); o.value = s; if (s === (p.sizes.indexOf("M") > -1 ? "M" : p.sizes[p.sizes.length - 1])) o.selected = true; sel.appendChild(o); });
         buy.appendChild(lab); buy.appendChild(sel);
       }
       var btn = el("button", "btn primary add", T[lang].add); btn.type = "button";
