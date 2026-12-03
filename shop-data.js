@@ -30,6 +30,32 @@ window.MU5A = {
       badge: { de: "NEU", tr: "YENİ", en: "NEW" }
     },
     {
+      id: "filistin-hoodie",
+      img: "img/urun/filistin-hoodie.webp",
+      price: 59.90,
+      sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
+      name: { de: "Hoodie Palästina × Türkei", tr: "Filistin × Türkiye Hoodie", en: "Hoodie Palestine × Türkiye" },
+      desc: {
+        de: "Premium-Hoodie Cotton Heritage M2580, schwarz, MU5A mit Flaggen auf der Brust gestickt.",
+        tr: "Premium hoodie Cotton Heritage M2580, siyah, göğüste bayraklı MU5A nakışı.",
+        en: "Premium hoodie Cotton Heritage M2580, black, MU5A with flags embroidered on the chest."
+      },
+      badge: { de: "NEU", tr: "YENİ", en: "NEW" }
+    },
+    {
+      id: "klasik-hoodie",
+      img: "img/urun/klasik-hoodie.webp",
+      price: 54.90,
+      sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
+      name: { de: "Hoodie MU5A Classic", tr: "MU5A Klasik Hoodie", en: "MU5A Classic Hoodie" },
+      desc: {
+        de: "Premium-Hoodie Cotton Heritage M2580, schwarz, MU5A in Weiß mit gelber 5 auf der Brust gestickt.",
+        tr: "Premium hoodie Cotton Heritage M2580, siyah, göğüste beyaz MU5A, sarı 5 nakışı.",
+        en: "Premium hoodie Cotton Heritage M2580, black, MU5A in white with a yellow 5 embroidered on the chest."
+      },
+      badge: { de: "NEU", tr: "YENİ", en: "NEW" }
+    },
+    {
       id: "eskitme-kep",
       img: "img/urun/eskitme-kep.webp",
       price: 32.90,
