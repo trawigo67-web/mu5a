@@ -31,7 +31,7 @@ window.MU5A = {
     },
     {
       id: "filistin-hoodie",
-      img: "img/urun/filistin-hoodie.webp",
+      img: "img/urun/filistin-hoodie.webp?v=2",
       price: 59.90,
       sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
       name: { de: "Hoodie Palästina × Türkei", tr: "Filistin × Türkiye Hoodie", en: "Hoodie Palestine × Türkiye" },
@@ -44,7 +44,7 @@ window.MU5A = {
     },
     {
       id: "klasik-hoodie",
-      img: "img/urun/klasik-hoodie.webp",
+      img: "img/urun/klasik-hoodie.webp?v=2",
       price: 54.90,
       sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
       name: { de: "Hoodie MU5A Classic", tr: "MU5A Klasik Hoodie", en: "MU5A Classic Hoodie" },
