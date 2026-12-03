@@ -1,64 +1,91 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="de">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>MU5A – Yakında · Demnächst · Coming soon</title>
-<meta name="description" content="Yazılışı MU5A, okunuşu Musa. Sayfa yapım aşamasında – Buko Games oyunlarını şimdi oyna.">
+<title>MU5A – Spiele &amp; Merch · Oyunlar &amp; Merch</title>
+<meta name="description" content="MU5A – gelesen Musa. Kostenlose Buko-Games-Spiele und offizieller MU5A-Merch: Caps und Beanies, bestickt.">
 <meta name="theme-color" content="#0E0E0E">
-<meta property="og:title" content="MU5A – Yakında">
-<meta property="og:description" content="Yazılışı MU5A, okunuşu Musa.">
-<style>
-@font-face{font-family:Anton;font-weight:400;font-display:swap;src:url(anton-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Anton;font-weight:400;font-display:swap;src:url(anton-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(inter-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
-@font-face{font-family:Inter;font-weight:500;font-display:swap;src:url(inter-latin-ext-500-normal.woff2) format("woff2");unicode-range:U+0100-02AF,U+0304,U+0308,U+0329,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
-:root{--bg:#0E0E0E;--accent:#FFB400;--fg:#FFFFFF;--muted:#BDBDBD}
-*{box-sizing:border-box}
-html,body{margin:0;min-height:100%;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;font-weight:500}
-body{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:32px 20px;text-align:center}
-.stripe{position:fixed;left:0;right:0;height:10px;background:repeating-linear-gradient(-45deg,var(--accent) 0 18px,var(--bg) 18px 36px)}
-.stripe.top{top:0}.stripe.bottom{bottom:0}
-.soon{font-family:Anton,Impact,sans-serif;letter-spacing:6px;font-size:clamp(16px,3.2vw,24px);color:var(--accent);margin:0 0 8px}
-.logo{font-family:Anton,Impact,sans-serif;font-size:clamp(110px,30vw,260px);line-height:1;letter-spacing:4px;margin:0;display:flex;justify-content:center}
-.logo .five{color:var(--accent)}
-.bar{width:min(420px,70vw);height:6px;border-radius:3px;background:var(--accent);margin:22px auto 24px}
-.slogan{font-family:Anton,Impact,sans-serif;font-size:clamp(26px,6vw,48px);line-height:1.08;letter-spacing:1px;margin:0}
-.slogan span{color:var(--accent)}
-.status{margin:22px 0 34px;font-size:clamp(12px,2.6vw,15px);letter-spacing:4px;color:var(--muted);text-transform:uppercase;line-height:2}
-.status b{color:var(--fg);font-weight:500}
-.play{display:inline-flex;align-items:center;gap:14px;background:var(--accent);color:#0E0E0E;text-decoration:none;font-family:Anton,Impact,sans-serif;font-size:clamp(22px,5vw,30px);letter-spacing:2px;padding:16px 38px;border-radius:14px;box-shadow:0 0 0 0 rgba(255,180,0,.6);animation:pulse 2.2s infinite;transition:transform .15s}
-.play:hover,.play:focus-visible{transform:scale(1.05)}
-.play svg{width:26px;height:26px}
-.sub{margin-top:12px;font-size:13px;letter-spacing:3px;color:var(--muted)}
-footer{margin-top:44px;font-size:12px;letter-spacing:3px;color:#777}
-footer a{color:#999;text-decoration:none}
-footer a:hover{color:var(--accent)}
-@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,180,0,.55)}70%{box-shadow:0 0 0 18px rgba(255,180,0,0)}100%{box-shadow:0 0 0 0 rgba(255,180,0,0)}}
-@media (prefers-reduced-motion:reduce){.play{animation:none}}
-</style>
+<meta property="og:title" content="MU5A – Spiele & Merch">
+<meta property="og:description" content="Yazılışı MU5A, okunuşu Musa. Oyunlar ve merch.">
+<meta property="og:image" content="https://mu5a.de/img/urun/filistin-kep.webp">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="stripe top"></div>
+<div class="stripe"></div>
 
-<p class="soon">YAKINDA · DEMNÄCHST · COMING SOON</p>
-<h1 class="logo" aria-label="MU5A"><span>MU</span><span class="five">5</span><span>A</span></h1>
-<div class="bar"></div>
-<p class="slogan">YAZILIŞI MU5A,<br>OKUNUŞU <span>MUSA.</span></p>
+<header class="top">
+  <a class="mini-logo" href="#start" aria-label="MU5A Start">MU<span class="five">5</span>A</a>
+  <nav class="nav" aria-label="Navigation">
+    <a href="#oyunlar" data-i18n="navGames">Spiele</a>
+    <a href="#merch" data-i18n="navMerch">Merch</a>
+  </nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label="Sprache / Dil / Language">
+      <button type="button" data-lang="de" aria-pressed="true">DE</button>
+      <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button type="button" class="cart-btn" id="cartOpen" aria-label="Warenkorb öffnen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="17" cy="20" r="1.4" fill="currentColor"/></svg>
+      <span class="count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
 
-<p class="status">
-  <b>MU5A.com</b> yapım aşamasında<br>
-  <span lang="de">Seite im Aufbau</span> · <span lang="en">Under construction</span>
-</p>
+<main id="start">
+  <section class="hero">
+    <h1 class="logo" aria-label="MU5A"><span>MU</span><span class="five">5</span><span>A</span></h1>
+    <div class="bar"></div>
+    <p class="slogan" data-i18n-html="slogan">GESCHRIEBEN MU5A,<br>GELESEN <span>MUSA.</span></p>
+    <div class="cta">
+      <a class="btn primary" href="#oyunlar" data-i18n="ctaGames">Zu den Spielen</a>
+      <a class="btn ghost" href="#merch" data-i18n="ctaMerch">Zum Merch</a>
+    </div>
+  </section>
 
-<a class="play" href="https://xenosmart.de/spiel/">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z"/></svg>
-  OYUNLARA GİT
-</a>
-<div class="sub">ZU DEN SPIELEN · PLAY THE GAMES</div>
+  <section id="oyunlar" class="section">
+    <h2 class="h2"><span data-i18n="gamesTitle">Spiele</span> <small data-i18n="gamesSub">10 kostenlose Spiele von Buko Games</small></h2>
+    <div class="games" id="games"></div>
+  </section>
 
-<footer>MU5A · ÇAYCUM4 · <a href="https://xenosmart.de/impressum.html">Impressum</a></footer>
+  <section id="merch" class="section">
+    <h2 class="h2"><span>Merch</span> <small data-i18n="merchSub">Bestickt · versandt aus der EU</small></h2>
+    <div class="products" id="products"></div>
+    <p class="note" data-i18n="priceNote">Alle Preise sind Endpreise. Gemäß § 19 UStG wird keine Umsatzsteuer berechnet. Zzgl. Versand.</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div>MU5A · ÇAYCUM4 · Bukalemun Studios</div>
+  <nav aria-label="Rechtliches">
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="agb.html">AGB</a>
+    <a href="widerruf.html">Widerruf</a>
+    <a href="versand.html">Versand</a>
+  </nav>
+</footer>
+
+<div class="drawer-back" id="drawerBack" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Warenkorb" aria-hidden="true">
+  <div class="drawer-head">
+    <h2 data-i18n="cartTitle">Warenkorb</h2>
+    <button type="button" class="x" id="cartClose" aria-label="Schließen">×</button>
+  </div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="row"><span data-i18n="subtotal">Zwischensumme</span><b id="cartSubtotal">0,00 €</b></div>
+    <div class="row muted"><span data-i18n="shipping">Versand</span><span id="cartShipping">5,90 €</span></div>
+    <div class="row total"><span data-i18n="total">Gesamt</span><b id="cartTotal">0,00 €</b></div>
+    <p class="legal" data-i18n-html="legalNote">Mit dem Klick geht es zur sicheren Zahlung. Es gelten unsere <a href="agb.html">AGB</a>; Informationen zum <a href="widerruf.html">Widerrufsrecht</a> und zum <a href="datenschutz.html">Datenschutz</a>.</p>
+    <button type="button" class="btn primary wide" id="checkout" data-i18n="checkout">Zahlungspflichtig bestellen</button>
+    <p class="msg" id="checkoutMsg" role="status"></p>
+  </div>
+</aside>
 
 <div class="stripe bottom"></div>
+<script src="shop-data.js"></script>
+<script src="shop.js"></script>
 </body>
 </html>
