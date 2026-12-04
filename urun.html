@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>MU5A Merch</title>
+<meta name="description" content="Offizieller MU5A-Merch: bestickte Caps, Beanies und Hoodies. Versand aus der EU.">
+<meta name="theme-color" content="#0E0E0E">
+<meta property="og:title" content="MU5A – Spiele & Merch">
+<meta property="og:description" content="Yazılışı MU5A, okunuşu Musa. Oyunlar ve merch.">
+<meta property="og:image" content="https://mu5a.de/img/urun/filistin-kep.webp">
+<link rel="stylesheet" href="style.css?v=5">
+</head>
+<body>
+<div class="stripe"></div>
+
+<header class="top">
+  <a class="mini-logo" href="index.html" aria-label="MU5A Start">MU<span class="five">5</span>A</a>
+  <nav class="nav" aria-label="Navigation">
+    <a href="index.html#oyunlar" data-i18n="navGames">Spiele</a>
+    <a href="index.html#merch" data-i18n="navMerch">Merch</a>
+  </nav>
+  <div class="tools">
+    <div class="lang" role="group" aria-label="Sprache / Dil / Language">
+      <button type="button" data-lang="de" aria-pressed="true">DE</button>
+      <button type="button" data-lang="tr" aria-pressed="false">TR</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <button type="button" class="cart-btn" id="cartOpen" aria-label="Warenkorb öffnen">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.4 11.2a2 2 0 0 0 2 1.6h7.7a2 2 0 0 0 2-1.5L21 8H6.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="10" cy="20" r="1.4" fill="currentColor"/><circle cx="17" cy="20" r="1.4" fill="currentColor"/></svg>
+      <span class="count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<main id="pdp" class="pdp-page"></main>
+
+<footer class="foot">
+  <div>MU5A · ÇAYCUM4 · Bukalemun Studios</div>
+  <nav aria-label="Rechtliches">
+    <a href="impressum.html">Impressum</a>
+    <a href="datenschutz.html">Datenschutz</a>
+    <a href="agb.html">AGB</a>
+    <a href="widerruf.html">Widerruf</a>
+    <a href="versand.html">Versand</a>
+  </nav>
+</footer>
+
+<div class="drawer-back" id="drawerBack" hidden></div>
+<aside class="drawer" id="drawer" aria-label="Warenkorb" aria-hidden="true">
+  <div class="drawer-head">
+    <h2 data-i18n="cartTitle">Warenkorb</h2>
+    <button type="button" class="x" id="cartClose" aria-label="Schließen">×</button>
+  </div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="row"><span data-i18n="subtotal">Zwischensumme</span><b id="cartSubtotal">0,00 €</b></div>
+    <div class="row muted"><span data-i18n="shipping">Versand</span><span id="cartShipping">5,90 €</span></div>
+    <div class="row total"><span data-i18n="total">Gesamt</span><b id="cartTotal">0,00 €</b></div>
+    <p class="legal" data-i18n-html="legalNote">Mit dem Klick geht es zur sicheren Zahlung. Es gelten unsere <a href="agb.html">AGB</a>; Informationen zum <a href="widerruf.html">Widerrufsrecht</a> und zum <a href="datenschutz.html">Datenschutz</a>.</p>
+    <button type="button" class="btn primary wide" id="checkout" data-i18n="checkout">Zahlungspflichtig bestellen</button>
+    <p class="msg" id="checkoutMsg" role="status"></p>
+  </div>
+</aside>
+
+<div class="stripe bottom"></div>
+<script src="shop-data.js?v=5"></script>
+<script src="shop.js?v=5"></script>
+</body>
+</html>
