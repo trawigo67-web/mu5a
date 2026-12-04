@@ -206,3 +206,4 @@ body.noscroll{overflow:hidden}
 .stage .main{height:100%}
 .gallery,.info,.pdp>*{min-width:0}
 .pdp-page{overflow-x:clip}
+.stage .nav[hidden],.stage .count[hidden],.lb-nav[hidden],.lb-count[hidden],.thumbs[hidden]{display:none}
